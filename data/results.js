@@ -1,5 +1,5 @@
 window.RESULTS = {
- "updated": "2026-12-03T16:44:46Z",
+ "updated": "2026-12-04T09:05:20Z",
  "source": "openfootball/worldcup.json",
  "matches": {
   "A-mexico-vs-south-africa": {
